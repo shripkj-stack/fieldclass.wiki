@@ -1,0 +1,36 @@
+# Getting started
+
+## Download and open
+
+1. **Download:** [Download FieldClass (latest version)](https://github.com/shripkj-stack/fieldclass/releases/latest/download/fieldclass.html). The file is about 5 MB.
+   *Or* open the [Releases page](https://github.com/shripkj-stack/fieldclass/releases), choose a version and click `fieldclass.html` under **Assets**.
+2. **Move it** somewhere permanent, such as Documents, and always open it from the same place. Your work is stored in the browser for that file location; a copy opened from another folder starts with an empty workspace.
+3. **Open it** by double-clicking. It opens in your browser. Chrome or Edge are recommended; Firefox also works.
+4. **On a phone:** download the file, then open it from the Files app in Chrome.
+
+> Clicking `fieldclass.html` in the repository's file list shows its code. Use the download link instead.
+
+## Keep your work safe
+
+- **Settings & Backup → Download backup** saves your whole workspace as one file. Do this regularly.
+- **Automatic backups** can save to a folder of your choice, and optionally to a second folder on another drive, a USB stick or a cloud-synced folder.
+- Backups can be **protected with a password** (AES-256-GCM).
+- The backup indicator in the top bar shows when you last backed up. If the workspace is ever empty, FieldClass offers to recover it from the newest backup.
+
+More: [[Privacy and backups]].
+
+## Update to a new version
+
+Download the new `fieldclass.html` and replace the old file **in the same place**. Your workspace stays. The version is shown at the bottom of the sidebar.
+
+## First steps
+
+- Every tool has a **Use example data** button. **⤓ Example data (Excel)** downloads all the examples, with their expected results, as one workbook ([`FieldClass_example_data.xlsx`](https://github.com/shripkj-stack/fieldclass/blob/main/examples/FieldClass_example_data.xlsx)). They also make ready-made practice exercises for students.
+- **Ctrl+K** searches everything in your workspace.
+- **📖 Help** opens the user guide; a **▶ Video** button appears on pages that have a tutorial.
+
+**Prefer to watch?** The [Getting started video](https://youtu.be/XGPOJJsRXnU) (3 minutes) shows these steps.
+
+## Archived, citable copy
+
+Open [doi.org/10.5281/zenodo.24728987](https://doi.org/10.5281/zenodo.24728987), download the zip under **Files**, unzip it and open `fieldclass.html`.
