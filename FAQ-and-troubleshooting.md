@@ -1,0 +1,37 @@
+# FAQ and troubleshooting
+
+**My workspace is empty.**
+You probably opened the file from a different folder or browser, each of which keeps its own storage, or the file has a different name. Open it from its usual place, or use **Restore backup** in Settings & Backup.
+
+**Clicking the file on GitHub shows code instead of the app.**
+Use the [download link](https://github.com/shripkj-stack/fieldclass/releases/latest/download/fieldclass.html), or the file under **Assets** on the [Releases page](https://github.com/shripkj-stack/fieldclass/releases).
+
+**I deleted something by mistake.**
+Open **Settings & Backup → Recently deleted** and click **Restore**. Items are kept for 30 days.
+
+**A restore replaced work I wanted to keep.**
+Open **Settings & Backup → Safety copies** and restore the copy made "Before restoring …". Next time choose **Merge**.
+
+**Automatic backups are not available.**
+They need Chrome or Edge. In Firefox, use **Download backup** regularly.
+
+**The R script says DIFFERS.**
+Small differences can come from different package versions or from random resampling (bootstrap, permutations); the script notes where this is expected. Otherwise please report it with the **Result differs from R** [issue template](https://github.com/shripkj-stack/fieldclass/issues/new/choose) and attach the script.
+
+**Installing an R package times out.**
+Run `options(timeout = 600)`, choose a nearby mirror with `chooseCRANmirror()`, and on Windows install with `type = "binary"`.
+
+**The Analysis history says the data have changed.**
+The dataset's values changed after the analysis ran, so running it again would give different numbers. **📂 Data as used** opens the data exactly as the analysis used them. See [[Reproducibility and Analysis history]].
+
+**A test result looks wrong.**
+Check that values are in the right boxes and order (paired tests), that decimal commas were converted, and look at the data checks in the *Which test should I use?* guide.
+
+**A CSV file came in as a single column.**
+FieldClass reads files separated by commas, semicolons or tabs. If a file still arrives as one column, save it from Excel as "CSV UTF-8 (comma delimited)", or import the Excel file itself.
+
+**What can FieldClass not do?**
+It cannot check how your data were collected (design, independence, the experimental unit), it does not search literature databases, and it has no shared accounts or live editing. Phylogenetic, network and Bayesian meta-analysis are not included: export the R script and continue in R. The full list is in the user guide, chapter 14 *Limitations*.
+
+**Where do I report a problem or suggest a feature?**
+On the [Issues page](https://github.com/shripkj-stack/fieldclass/issues/new/choose). Please give the version (bottom of the sidebar) and your browser.
