@@ -2,7 +2,7 @@
 
 ## Download and open
 
-1. **Download:** [Download FieldClass (latest version)](https://github.com/shripkj-stack/fieldclass/releases/latest/download/fieldclass.html). The file is about 5 MB.
+1. **Download:** [Download FieldClass (latest version)](https://github.com/shripkj-stack/fieldclass/releases/latest/download/fieldclass.html). The file is about 6 MB.
    *Or* open the [Releases page](https://github.com/shripkj-stack/fieldclass/releases), choose a version and click `fieldclass.html` under **Assets**.
 2. **Move it** somewhere permanent, such as Documents, and always open it from the same place. Your work is stored in the browser for that file location; a copy opened from another folder starts with an empty workspace.
 3. **Open it** by double-clicking. It opens in your browser. Chrome or Edge are recommended; Firefox also works.
@@ -23,13 +23,19 @@ More: [[Privacy and backups]].
 
 Download the new `fieldclass.html` and replace the old file **in the same place**. Your workspace stays. The version is shown at the bottom of the sidebar.
 
+## An icon on the desktop (Windows)
+
+**Settings & Backup → Install & offline use** makes a shortcut that opens FieldClass in its own window, with its logo on the desktop and the taskbar. The page shows every step, including **Unblock**, which Windows often needs. After version 1.77, make the shortcut again to get the new logo.
+
 ## First steps
 
-- Every tool has a **Use example data** button. **⤓ Example data (Excel)** downloads all the examples, with their expected results, as one workbook ([`FieldClass_example_data.xlsx`](https://github.com/shripkj-stack/fieldclass/blob/main/examples/FieldClass_example_data.xlsx)). They also make ready-made practice exercises for students.
+- Every tool has a **Use example data** button, and **Reset** with Undo. **Example data (Excel)** downloads all the examples, with their expected results, as one workbook ([`FieldClass_example_data.xlsx`](https://github.com/shripkj-stack/fieldclass/blob/main/examples/FieldClass_example_data.xlsx)). They also make ready-made practice exercises for students.
+- **Paste from Excel:** copy the cells, with their headings, and paste them into a data box. The line under the box says what was read.
+- The **«** button at the top of the menu closes it to icons; **»** opens it again.
 - **Ctrl+K** searches everything in your workspace.
-- **📖 Help** opens the user guide; a **▶ Video** button appears on pages that have a tutorial.
+- **Help** opens the user guide; a **Video** button appears on pages that have a tutorial.
 
-**Prefer to watch?** The [Getting started video](https://youtu.be/XGPOJJsRXnU) (3 minutes) shows these steps.
+**Prefer to watch?** The [Getting started video](https://youtu.be/VmqKOH0DvGo) (3 minutes) shows these steps.
 
 ## Archived, citable copy
 
