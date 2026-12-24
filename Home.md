@@ -10,7 +10,7 @@ FieldClass brings statistics, meta-analysis, community and field ecology, system
 
 *FieldClass 1.78 with the sample workspace. The records shown are invented.*
 
-[**⬇ Download the latest version**](https://github.com/shripkj-stack/fieldclass/releases/latest/download/fieldclass.html) · [Releases](https://github.com/shripkj-stack/fieldclass/releases) · [User guide (PDF)](https://github.com/shripkj-stack/fieldclass/blob/main/docs/FieldClass_user_guide.pdf) · [Video tutorials](https://www.youtube.com/playlist?list=PLO2b0mnKBkYE) · [Cite (DOI 10.5281/zenodo.24728987)](https://doi.org/10.5281/zenodo.24728987)
+[**⬇ Download the latest version**](https://github.com/shripkj-stack/fieldclass/releases/latest/download/fieldclass.html) · [Releases](https://github.com/shripkj-stack/fieldclass/releases) · [User guide (PDF)](https://github.com/shripkj-stack/fieldclass/blob/main/docs/FieldClass_user_guide.pdf) · [Video tutorials](https://www.youtube.com/playlist?list=PLO2b0mnKBkYE) · [News on WhatsApp](https://whatsapp.com/channel/0029Vb9TvfGGehEPOzVdm31r) · [Cite (DOI 10.5281/zenodo.24728987)](https://doi.org/10.5281/zenodo.24728987)
 
 ## Start here
 
@@ -28,6 +28,7 @@ FieldClass brings statistics, meta-analysis, community and field ecology, system
 
 ## New in the latest versions
 
+- **1.79** — import slides from PowerPoint, PDF and Word; presenter view with notes, timer and a window for the projector; pen, pointer, undo.
 - **1.78** — enzyme kinetics (Vmax, Km, kind of inhibition) and growth curves (von Bertalanffy, Gompertz, logistic).
 - **1.77** — FieldClass can be open in two windows without losing work; a new logo and full name; files with several hundred thousand rows.
 - **1.76** — paste from Excel into every data box.
