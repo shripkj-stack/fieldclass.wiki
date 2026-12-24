@@ -1,8 +1,14 @@
-# FieldClass
+<img src="https://raw.githubusercontent.com/shripkj-stack/fieldclass/main/docs/logo.svg" alt="FieldClass logo" width="88" align="right">
+
+# FieldClass: Biology Research & Teaching
 
 **A private, offline workspace for biology research and teaching — in a single HTML file.**
 
-FieldClass brings statistics, meta-analysis, community and field ecology, systematic-review tools and a Teaching Studio together in one file that runs in your browser. No installation, no account and no internet are needed, and your data never leave your computer. Every calculation is checked against R: **1705 of 1705 reference values agree** (335 cases).
+FieldClass brings statistics, meta-analysis, community and field ecology, systematic-review tools and a Teaching Studio together in one file that runs in your browser. No installation, no account and no internet are needed, and your data never leave your computer. Every calculation is checked against R: **2788 of 2788 reference values agree** (572 cases).
+
+![The Home page of FieldClass 1.78 with a sample project, tasks and classes](https://raw.githubusercontent.com/shripkj-stack/fieldclass/main/docs/screenshot.png)
+
+*FieldClass 1.78 with the sample workspace. The records shown are invented.*
 
 [**⬇ Download the latest version**](https://github.com/shripkj-stack/fieldclass/releases/latest/download/fieldclass.html) · [Releases](https://github.com/shripkj-stack/fieldclass/releases) · [User guide (PDF)](https://github.com/shripkj-stack/fieldclass/blob/main/docs/FieldClass_user_guide.pdf) · [Video tutorials](https://www.youtube.com/playlist?list=PLO2b0mnKBkYE) · [Cite (DOI 10.5281/zenodo.24728987)](https://doi.org/10.5281/zenodo.24728987)
 
@@ -20,16 +26,25 @@ FieldClass brings statistics, meta-analysis, community and field ecology, system
 | Cite FieldClass in a paper | [[Citing FieldClass]] |
 | Change the code or report a bug | [[For developers]] |
 
+## New in the latest versions
+
+- **1.78** — enzyme kinetics (Vmax, Km, kind of inhibition) and growth curves (von Bertalanffy, Gompertz, logistic).
+- **1.77** — FieldClass can be open in two windows without losing work; a new logo and full name; files with several hundred thousand rows.
+- **1.76** — paste from Excel into every data box.
+- **1.75** — Back and Reset everywhere; water quality from invertebrates.
+
+All changes: [CHANGELOG](https://github.com/shripkj-stack/fieldclass/blob/main/CHANGELOG.md).
+
 ## In one minute
 
 1. [Download `fieldclass.html`](https://github.com/shripkj-stack/fieldclass/releases/latest/download/fieldclass.html) and move it somewhere permanent, such as Documents.
 2. Double-click it: it opens in your browser (Chrome or Edge recommended; Firefox also works).
 3. Every tool has a **Use example data** button: try it, then replace the example with your own data.
-4. Under a result, **⤓ R script** repeats the analysis in R and **📝 Methods text** writes the methods paragraph.
+4. The result starts with the finding in one sentence. Under it, **R script** repeats the analysis in R and **Methods text** writes the methods paragraph.
 5. Back up your work regularly with **Settings & Backup → Download backup**, or set up automatic backups.
 
 ## About
 
-FieldClass is developed by **Dr. Pathik Kr Jana** ([ORCID 0000-0002-8721-3249](https://orcid.org/0000-0002-8721-3249)), Department of Zoology, Debra Thana Sahid Kshudiram Smriti Mahavidyalaya, West Bengal, India, with AI assistance (Anthropic's Claude) for writing and testing code. It is free and open source under the [MIT licence](https://github.com/shripkj-stack/fieldclass/blob/main/LICENSE).
+FieldClass is developed by **Dr. Pathik Kr Jana** ([ORCID 0000-0002-8721-3249](https://orcid.org/0000-0002-8721-3249)), Department of Zoology, Debra Thana Sahid Kshudiram Smriti Mahavidyalaya, West Bengal, India, with AI assistance (Anthropic's Claude) for writing and testing code. FieldClass is not connected with FieldClass AI or Fieldglass. It is free and open source under the [MIT licence](https://github.com/shripkj-stack/fieldclass/blob/main/LICENSE).
 
 The full manual is built into the app (**📖 Help** in the top bar) and is also in the repository as [USER_GUIDE.md](https://github.com/shripkj-stack/fieldclass/blob/main/docs/USER_GUIDE.md). This wiki is a short guide to it.
