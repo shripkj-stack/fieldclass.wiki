@@ -15,13 +15,15 @@
 ```
 python tools/build.py          # build fieldclass.html
 python tools/methods.py        # method cards and METHODS.md (--check in CI)
-cd tests && npm run checks     # source rules, validation in Node, plausibility, review, engine contract, analysis records
+cd tests && npm run checks     # source rules, validation in Node, plausibility, engine contract, simulations and more
 npx playwright test            # browser tests: Chromium, Firefox, WebKit
 npm run validate               # validation inside the app, in a browser
 ```
 GitHub Actions runs all of these on every change, and also runs every exported example R script in R and compares the regenerated reference values.
 
-Source rules include: one definition per function; engines are pure; colours come from design tokens; third-party files match their records; and code outside `engine/` calls a method's engine functions only through `fcRun`.
+Source rules include: one definition per function; engines are pure; colours come from design tokens; third-party files match their records; code outside `engine/` calls a method's engine functions only through `fcRun`; and long lists use `fcMax`, `fcMin` and `fcPush` instead of `Math.max(...list)`.
+
+**The version on this wiki** is updated by hand after a release: numbers on *Home* and *Validation*, the version on *Citing FieldClass*, and the pictures in `docs/images/` of the repository.
 
 ## Reporting problems
 Use the [issue templates](https://github.com/shripkj-stack/fieldclass/issues/new/choose): **Bug report**, **Result differs from R** (the most valuable kind: attach the exported R script and its output) and **Feature request**.
