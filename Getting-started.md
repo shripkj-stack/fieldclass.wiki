@@ -37,6 +37,8 @@ Download the new `fieldclass.html` and replace the old file **in the same place*
 
 **Prefer to watch?** The [Getting started video](https://youtu.be/VmqKOH0DvGo) (3 minutes) shows these steps.
 
+**New versions:** FieldClass works offline, so it cannot tell you about them. The [FieldClass channel on WhatsApp](https://whatsapp.com/channel/0029Vb9TvfGGehEPOzVdm31r) announces each one.
+
 ## Archived, citable copy
 
 Open [doi.org/10.5281/zenodo.24728987](https://doi.org/10.5281/zenodo.24728987), download the zip under **Files**, unzip it and open `fieldclass.html`.
