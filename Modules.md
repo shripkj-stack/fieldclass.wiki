@@ -3,7 +3,9 @@
 A short map of FieldClass. Each module has its own chapter in the [user guide](https://github.com/shripkj-stack/fieldclass/blob/main/docs/USER_GUIDE.md), and every tool has example data.
 
 ## Statistics Lab
-Descriptive statistics, t-tests, Mann–Whitney, paired tests, Wilcoxon signed-rank, Pearson and Spearman correlation, simple linear regression, one-way ANOVA with Tukey HSD, Kruskal–Wallis, Friedman, chi-square, Fisher's exact test, goodness of fit, the exact binomial test, and Shapiro–Wilk and Brown–Forsythe checks.
+![A t-test in the Statistics Lab: data on the left, the finding, a chart and the numbers on the right](https://raw.githubusercontent.com/shripkj-stack/fieldclass/main/docs/images/statistics-lab.png)
+
+Each test has its own page: the data on the left; the finding in one sentence, a chart of every value and the numbers on the right. Descriptive statistics, t-tests, Mann–Whitney, paired tests, Wilcoxon signed-rank, Pearson and Spearman correlation, simple linear regression, one-way ANOVA with Tukey HSD, Kruskal–Wallis, Friedman, chi-square, Fisher's exact test, McNemar's test, goodness of fit, the exact binomial test, confidence intervals of proportions (Wilson and others), and Shapiro–Wilk and Brown–Forsythe checks.
 
 - **Which test should I use?** asks about the study design, checks normality, equal variances, outliers and expected counts, recommends a test with reasons and opens it with your data.
 - **Linear models & GLMs**: two-way ANOVA, ANCOVA, Poisson, negative binomial and binomial GLMs with marginal means, and zero-inflated and hurdle count models.
@@ -12,25 +14,53 @@ Descriptive statistics, t-tests, Mann–Whitney, paired tests, Wilcoxon signed-r
 - **Group charts**: journal-ready comparison charts with significance letters (Tukey, Games–Howell, Dunn), as SVG, PNG or TIFF at 300–600 dpi.
 - **Data visualisation**: histograms, violin and density plots, scatter plots with fitted lines, line graphs, bar charts, Q–Q plots, correlation matrices and clustered heatmaps, each with an R (ggplot2) script.
 - **Analysis history**: every analysis you run, with its data and dataset version. See [[Reproducibility and Analysis history]].
+- **Analysis plans**: write down the planned analysis and lock it before you look at the result.
 
 ## Meta-Analysis Studio
 Effect sizes (standardised mean differences, ratio of means, odds and risk ratios and more), fixed, DerSimonian–Laird and REML models with (modified) Knapp–Hartung, heterogeneity and prediction intervals, subgroups, meta-regression, leave-one-out, Egger's test, trim-and-fill, forest, funnel and orchard plots, and multilevel models for several effect sizes per study.
 
 ## Biology Toolkit
-- **Community ecology**: diversity indices, Chao1 and ACE, rarefaction, Hill numbers with rarefaction and extrapolation by sample size and coverage (iNEXT method), Hutcheson's t, similarity indices, incidence-based richness and species accumulation, beta-diversity partitioning.
-- **Many sites**: cluster analysis, NMDS, PCoA, PCA, PERMANOVA, ANOSIM, PERMDISP, environmental fitting, indicator species (IndVal), SIMPER, and CCA and RDA with permutation tests.
-- **Field methods**: mark–recapture (Lincoln–Petersen, Schnabel, removal), Cormack–Jolly–Seber survival with goodness-of-fit tests, Jolly–Seber (POPAN) population size, single-season occupancy with imperfect detection, resource selection, niche breadth and overlap, dispersion indices, life tables, growth, length–weight, IVI and point-centred quarter, degree-days.
-- **Bioassays, survival and behaviour**: LC50/LD50 by probit or logit with Abbott's correction and fiducial limits, Kaplan–Meier curves and log-rank tests, circular statistics, the Mantel test.
-- **Laboratory**: genetics (Hardy–Weinberg), unit, coordinate and laboratory calculators.
+![The Biology Toolkit with its groups of tools](https://raw.githubusercontent.com/shripkj-stack/fieldclass/main/docs/images/biology-toolkit.png)
+
+**Species and communities**
+- Diversity indices, Chao1 and ACE, Hutcheson's t, similarity of two communities.
+- Rarefaction and extrapolation with Hill numbers, by sample size and by coverage (iNEXT method).
+- Many sites: cluster analysis, NMDS, PCoA, PCA, PERMANOVA, ANOSIM, PERMDISP, environmental fitting, indicator species (IndVal), SIMPER, CCA and RDA, beta-diversity partitioning.
+- Functional diversity from traits, and interaction networks (specialisation and nestedness).
+- **Water quality from invertebrates**: CPCB saprobic score (India), BMWP and ASPT, family biotic index, EPT families.
+- Richness and species accumulation from repeated surveys; distance decay (Mantel test).
+
+**Populations and animals**
+- Mark–recapture (Lincoln–Petersen, Schnabel, removal), Cormack–Jolly–Seber survival with goodness-of-fit tests, Jolly–Seber (POPAN) population size.
+- Distance sampling from lines and points; repeated counts (N-mixture models); occupancy with imperfect detection.
+- Population growth, life tables, length–weight relationship, degree-days; matrix population models with good and bad years.
+- **Growth curves** of length, weight or numbers: von Bertalanffy, Gompertz and logistic, with tests between groups.
+- Behaviour: a recorder for the field that works offline on a phone, time budgets and sequences; activity times and directions.
+- Functional response (feeding trials), resource selection, niche breadth and overlap.
+- Survival and development times (Kaplan–Meier, log-rank).
+
+**Field, vegetation and laboratory**
+- Dispersion pattern, importance value index, point-centred quarter.
+- LC50/LD50 by probit or logit with Abbott's correction and fiducial limits.
+- **Enzyme kinetics**: Vmax and Km with 95% intervals, Hill curve, and competitive, non-competitive, uncompetitive and mixed inhibition.
+- Hardy–Weinberg, solutions, buffers, dilutions, centrifuge, units and coordinates.
+
+![Enzyme kinetics: rates with and without phosphate, and the fitted curves](https://raw.githubusercontent.com/shripkj-stack/fieldclass/main/docs/images/enzyme-kinetics.png)
+
+*Invented example data.*
 
 ## Research Hub
-Projects, literature (RIS and BibTeX import), title/abstract screening by one or two reviewers with agreement statistics, data extraction, manuscripts and PRISMA 2020 flow diagrams. **Review reproducibility** adds search documentation (PRISMA-S), provenance of every reference, likely-duplicate detection, conflict resolution, versioned extraction, risk of bias (RoB 2, ROBINS-I, SYRCLE, CEE), GRADE certainty and a Review Reproducibility Package.
+**Project workflow** shows each study on one page: question, data or evidence, analysis, result and report, with the next step. Results in a manuscript stay linked to their analysis and are flagged when a new run gives other numbers.
+
+Literature (CSV, RIS, BibTeX and CSL-JSON), title/abstract screening by one or two reviewers with agreement statistics, data extraction, manuscripts, and the PRISMA 2020 flow diagram and checklist. **Review reproducibility** adds search documentation (PRISMA-S), provenance of every reference, likely-duplicate detection, conflict resolution, versioned extraction, risk of bias (RoB 2, ROBINS-I, SYRCLE, CEE), GRADE certainty and a Review Reproducibility Package.
 
 ## Data Laboratory and Data Quality
-Datasets with variable types and validation rules, CSV and Excel import and export, data-quality reports, and a **data sheet designer** for 16 study types that produces Excel workbooks with drop-downs, range checks and a data dictionary.
+Datasets with variable types and validation rules, CSV and Excel import and export, data-quality reports, and a **data sheet designer** for 16 study types that produces Excel workbooks with drop-downs, range checks and a data dictionary. Files for other programs: Frictionless Data Package, Darwin Core Archive for GBIF and RO-Crate metadata.
 
 ## Teaching Studio
-Syllabus manager with course and programme outcomes, lecture planner, study material generator, presentation builder, diagram and infographic studio, a resource library, a question bank with Bloom's levels, an exam paper builder (English, Bengali or bilingual) and offline student quizzes with item analysis.
+![The overview of the Teaching Studio](https://raw.githubusercontent.com/shripkj-stack/fieldclass/main/docs/images/teaching-studio.png)
+
+Syllabus manager with course and programme outcomes, lecture planner, study material generator, presentation builder, diagram and infographic studio, a resource library, a question bank with Bloom's levels, an exam paper builder (English, Bengali or bilingual) and offline student quizzes with item analysis. Questions can be exported for Moodle (XML) and as QTI 2.1.
 
 ## Document Studio
 Merge, split, compress and edit PDFs, and offline OCR.
