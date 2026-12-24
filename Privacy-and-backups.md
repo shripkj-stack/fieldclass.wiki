@@ -8,12 +8,13 @@ The browser enforces this: `fieldclass.html` carries a Content Security Policy t
 ## What this means for you
 - Your work belongs to **this browser on this computer and this file location**. Another browser, another computer, or a copy of the file in another folder opens with an empty workspace. Move work with a backup file.
 - Clearing the browser's data (history, cookies and site data) can delete the workspace. **Keep backups.**
+- FieldClass can be open in **two windows** of the same browser. From version 1.77 each window takes over what the other saves; if one record was changed in both, both versions are kept.
 - There is no cloud copy and no sync between computers.
 
 ## Backups
 - **Download backup** (Settings & Backup) saves the whole workspace as one file.
 - **Automatic backups** write to a folder of your choice, and optionally to a second folder (another drive, a USB stick, a cloud-synced folder). They need Chrome or Edge; in Firefox, download backups regularly.
-- **🔒 Backup protection** encrypts backup files with a password (AES-256-GCM; key derived with PBKDF2-SHA-256, 600,000 iterations). Keep the password safe: a protected backup cannot be opened without it.
+- **Backup protection** encrypts backup files with a password (AES-256-GCM; key derived with PBKDF2-SHA-256, 600,000 iterations). Keep the password safe: a protected backup cannot be opened without it.
 - **Restore** shows a preview first, and can **Merge** a backup into your current work instead of replacing it.
 - **Safety copies** are made automatically before risky actions, such as a restore.
 - **Recently deleted** keeps deleted items for 30 days, with Undo.
