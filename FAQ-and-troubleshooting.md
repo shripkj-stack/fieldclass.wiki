@@ -22,10 +22,19 @@ Small differences can come from different package versions or from random resamp
 Run `options(timeout = 600)`, choose a nearby mirror with `chooseCRANmirror()`, and on Windows install with `type = "binary"`.
 
 **The Analysis history says the data have changed.**
-The dataset's values changed after the analysis ran, so running it again would give different numbers. **📂 Data as used** opens the data exactly as the analysis used them. See [[Reproducibility and Analysis history]].
+The dataset's values changed after the analysis ran, so running it again would give different numbers. **Data as used** opens the data exactly as the analysis used them. See [[Reproducibility and Analysis history]].
 
 **A test result looks wrong.**
 Check that values are in the right boxes and order (paired tests), that decimal commas were converted, and look at the data checks in the *Which test should I use?* guide.
+
+**The desktop icon still shows the old logo.**
+Unpin the old icon from the taskbar, then make the shortcut again in **Settings & Backup → Install & offline use**.
+
+**A dataset has a copy “(from the other window)”.**
+The same dataset was changed in two open windows, so FieldClass kept both versions. Compare them and delete the one you do not need.
+
+**A curve or model is refused, or a warning appears.**
+The data do not reach far enough for the answer, for example when growth has not begun to level off. The message says which data would help.
 
 **A CSV file came in as a single column.**
 FieldClass reads files separated by commas, semicolons or tabs. If a file still arrives as one column, save it from Excel as "CSV UTF-8 (comma delimited)", or import the Excel file itself.
