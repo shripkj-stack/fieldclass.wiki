@@ -28,6 +28,7 @@ FieldClass brings statistics, meta-analysis, community and field ecology, system
 
 ## New in the latest versions
 
+- **1.80** — design for slides: 13 themes, your own colours, college name and logo; questions with a hidden answer; charts from an analysis on a slide; handouts with lines for notes.
 - **1.79** — import slides from PowerPoint, PDF and Word; presenter view with notes, timer and a window for the projector; pen, pointer, undo.
 - **1.78** — enzyme kinetics (Vmax, Km, kind of inhibition) and growth curves (von Bertalanffy, Gompertz, logistic).
 - **1.77** — FieldClass can be open in two windows without losing work; a new logo and full name; files with several hundred thousand rows.
