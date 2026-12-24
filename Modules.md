@@ -60,7 +60,7 @@ Datasets with variable types and validation rules, CSV and Excel import and expo
 ## Teaching Studio
 ![The overview of the Teaching Studio](https://raw.githubusercontent.com/shripkj-stack/fieldclass/main/docs/images/teaching-studio.png)
 
-Syllabus manager with course and programme outcomes, lecture planner, study material generator, presentation builder, diagram and infographic studio, a resource library, a question bank with Bloom's levels, an exam paper builder (English, Bengali or bilingual) and offline student quizzes with item analysis. Questions can be exported for Moodle (XML) and as QTI 2.1.
+Syllabus manager with course and programme outcomes, lecture planner, study material generator, presentation builder (import from PowerPoint, PDF, Word or text; move and rewrite things on the slide; presenter view with notes, timer, pen and a window for the projector; export to PowerPoint and PDF), diagram and infographic studio, a resource library, a question bank with Bloom's levels, an exam paper builder (English, Bengali or bilingual) and offline student quizzes with item analysis. Questions can be exported for Moodle (XML) and as QTI 2.1.
 
 ## Document Studio
 Merge, split, compress and edit PDFs, and offline OCR.
