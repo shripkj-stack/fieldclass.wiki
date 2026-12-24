@@ -15,7 +15,7 @@
 - [[For developers]]
 
 **Links**
-- [⬇ Download](https://github.com/shripkj-stack/fieldclass/releases/latest/download/fieldclass.html)
+- [Download](https://github.com/shripkj-stack/fieldclass/releases/latest/download/fieldclass.html)
 - [User guide (PDF)](https://github.com/shripkj-stack/fieldclass/blob/main/docs/FieldClass_user_guide.pdf)
 - [Video tutorials](https://www.youtube.com/playlist?list=PLO2b0mnKBkYE)
 - [Report a problem](https://github.com/shripkj-stack/fieldclass/issues/new/choose)
