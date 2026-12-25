@@ -28,7 +28,13 @@ The dataset's values changed after the analysis ran, so running it again would g
 Check that values are in the right boxes and order (paired tests), that decimal commas were converted, and look at the data checks in the *Which test should I use?* guide.
 
 **The desktop icon still shows the old logo.**
-Unpin the old icon from the taskbar, then make the shortcut again in **Settings & Backup → Install & offline use**.
+Unpin the old icon from the taskbar, then make the shortcut again in **Update & install → Install & offline use** (before version 1.82: Settings & Backup).
+
+**I updated, but the old version opens.**
+The new file was saved in another folder or with another name, such as “fieldclass (1).html”. **Update & install** shows where the open file is. Put the new file there, with the same name.
+
+**“GitHub could not be reached” when I check for a new version.**
+You are offline, or your college network blocks GitHub. Download the file on another connection and replace the old one by hand.
 
 **A dataset has a copy “(from the other window)”.**
 The same dataset was changed in two open windows, so FieldClass kept both versions. Compare them and delete the one you do not need.
