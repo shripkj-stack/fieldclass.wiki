@@ -21,11 +21,21 @@ More: [[Privacy and backups]].
 
 ## Update to a new version
 
-Download the new `fieldclass.html` and replace the old file **in the same place**. Your workspace stays. The version is shown at the bottom of the sidebar.
+**From version 1.82**, open **Update & install** in the side menu (under System):
+
+1. Click **Check for a new version**, and read what is new.
+2. Click **Download backup**, to be safe.
+3. Click **Download**. FieldClass checks that the file is the released one.
+4. Click **Save over my file…**, choose the `fieldclass.html` that you use now, and answer **Yes** when it asks to replace it.
+5. Click **Load version …**. Your work stays.
+
+Step 4 needs Chrome or Edge on a computer; in other browsers the file goes to Downloads.
+
+**From an older version**, or if you prefer it by hand: download the [latest `fieldclass.html`](https://github.com/shripkj-stack/fieldclass/releases/latest) and replace the old file **in the same place** with the same name. Your workspace stays. The version is shown at the bottom of the sidebar.
 
 ## An icon on the desktop (Windows)
 
-**Settings & Backup → Install & offline use** makes a shortcut that opens FieldClass in its own window, with its logo on the desktop and the taskbar. The page shows every step, including **Unblock**, which Windows often needs. After version 1.77, make the shortcut again to get the new logo.
+**Update & install → Install & offline use** makes a shortcut that opens FieldClass in its own window, with its logo on the desktop and the taskbar. The page shows every step, including **Unblock**, which Windows often needs. After version 1.77, make the shortcut again to get the new logo.
 
 ## First steps
 
