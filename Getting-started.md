@@ -6,7 +6,8 @@
    *Or* open the [Releases page](https://github.com/shripkj-stack/fieldclass/releases), choose a version and click `fieldclass.html` under **Assets**.
 2. **Move it** somewhere permanent, such as Documents, and always open it from the same place. Your work is stored in the browser for that file location; a copy opened from another folder starts with an empty workspace.
 3. **Open it** by double-clicking. It opens in your browser. Chrome or Edge are recommended; Firefox also works.
-4. **On a phone:** download the file, then open it from the Files app in Chrome.
+4. **Say how you will use it:** as a teacher, a researcher or a student. Home then shows your first steps, and the side menu shows the pages for your work first. All others are under *More pages*.
+5. **On a phone:** download the file, then open it from the Files app in Chrome.
 
 > Clicking `fieldclass.html` in the repository's file list shows its code. Use the download link instead.
 
