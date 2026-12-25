@@ -28,6 +28,8 @@ FieldClass brings statistics, meta-analysis, community and field ecology, system
 
 ## New in the latest versions
 
+- **1.82** — a full-screen blackboard with graph paper, pages, writing on pictures and PDF files, and saving as PDF; new versions are found and saved from inside FieldClass; a clock and timer on every page.
+- **1.81** — diagrams for biology: 8 drawings to label, food webs, pyramids, pedigrees, Punnett squares, phylogenetic trees, pathways, keys and field layouts; scale bars; diagrams that appear step by step on slides.
 - **1.80** — design for slides: 13 themes, your own colours, college name and logo; questions with a hidden answer; charts from an analysis on a slide; handouts with lines for notes.
 - **1.79** — import slides from PowerPoint, PDF and Word; presenter view with notes, timer and a window for the projector; pen, pointer, undo.
 - **1.78** — enzyme kinetics (Vmax, Km, kind of inhibition) and growth curves (von Bertalanffy, Gompertz, logistic).
