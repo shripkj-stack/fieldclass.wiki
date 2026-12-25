@@ -33,6 +33,9 @@ Unpin the old icon from the taskbar, then make the shortcut again in **Update & 
 **I updated, but the old version opens.**
 The new file was saved in another folder or with another name, such as “fieldclass (1).html”. **Update & install** shows where the open file is. Put the new file there, with the same name.
 
+**While I present slides, the pointer or the zoom stops when I press on a picture.**
+This was a fault in version 1.84. Update to 1.84.1 or later (**Update & install**).
+
 **The tools of the blackboard have disappeared.**
 Press **H**, or tap the small button at the lower right. **?** shows all keys.
 
