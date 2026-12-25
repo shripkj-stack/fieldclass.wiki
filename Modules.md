@@ -60,7 +60,13 @@ Datasets with variable types and validation rules, CSV and Excel import and expo
 ## Teaching Studio
 ![The overview of the Teaching Studio](https://raw.githubusercontent.com/shripkj-stack/fieldclass/main/docs/images/teaching-studio.png)
 
-Syllabus manager with course and programme outcomes, lecture planner, study material generator, presentation builder (import from PowerPoint, PDF, Word or text; 13 themes, your own colours and college logo; questions from the bank with a hidden answer; charts and diagrams on slides; handouts; move and rewrite things on the slide; presenter view with notes, timer, pen and a window for the projector; export to PowerPoint and PDF), diagram and infographic studio, a resource library, a question bank with Bloom's levels, an exam paper builder (English, Bengali or bilingual) and offline student quizzes with item analysis. Questions can be exported for Moodle (XML) and as QTI 2.1.
+Syllabus manager with course and programme outcomes, lecture planner, study material generator, presentation builder (import from PowerPoint, PDF, Word or text; 13 themes, your own colours and college logo; questions from the bank with a hidden answer; charts and diagrams on slides; handouts; move and rewrite things on the slide; presenter view with notes, timer, pen and a window for the projector; export to PowerPoint and PDF), diagram and infographic studio (22 templates such as food web, pedigree, Punnett square, phylogenetic tree and pathway; 8 drawings to label; 172 icons; scale bars; step by step on slides; SVG files), a resource library, a question bank with Bloom's levels, an exam paper builder (English, Bengali or bilingual) and offline student quizzes with item analysis. Questions can be exported for Moodle (XML) and as QTI 2.1.
+
+**Blackboard** (from version 1.82): a full-screen board for touch screens, pen tablets and online classes. Pen, highlighter, eraser, shapes that snap to graph paper, text, pointer and curtain; pages with an overview; undo and reset. Pictures and PDF pages can be opened as pages to write on. Boards are saved as PDF, in Chrome and Edge also in a folder of your computer. A second window shows only the board, to share in Meet, Zoom or Teams.
 
 ## Document Studio
 Merge, split, compress and edit PDFs, and offline OCR.
+
+
+## System
+**Update & install**: look for a new version, read what is new, download it and save it over your file; the desktop shortcut, offline use and component updates. **Clock and timer** are in the top bar of every page. **Settings & Backup** holds backups, safety copies, appearance and your profile.
