@@ -33,6 +33,12 @@ Unpin the old icon from the taskbar, then make the shortcut again in **Update & 
 **I updated, but the old version opens.**
 The new file was saved in another folder or with another name, such as “fieldclass (1).html”. **Update & install** shows where the open file is. Put the new file there, with the same name.
 
+**The tools of the blackboard have disappeared.**
+Press **H**, or tap the small button at the lower right. **?** shows all keys.
+
+**Some pages are missing in the side menu.**
+You chose to see only the pages for your work. Click **More pages** in the menu, or change the choice in **Settings & Backup → How you use FieldClass**.
+
 **“GitHub could not be reached” when I check for a new version.**
 You are offline, or your college network blocks GitHub. Download the file on another connection and replace the old one by hand.
 
