@@ -28,6 +28,7 @@ FieldClass brings statistics, meta-analysis, community and field ecology, system
 
 ## New in the latest versions
 
+- **1.84.1** — a repair: while presenting slides, the pointer and *Enlarge a part* also work on pictures. New video: [Digital blackboard and presentations](https://youtu.be/AQta8DUGECc).
 - **1.84** — a pointer with a trail, a spotlight, easy zoom and neat lines, on the blackboard and on slides; H hides the tools, F is full screen, ? shows all keys.
 - **1.83** — an easy start for teachers, researchers and students; *Give your opinion*, a short form that also works without internet.
 - **1.82** — a full-screen blackboard with graph paper, pages, writing on pictures and PDF files, and saving as PDF; new versions are found and saved from inside FieldClass; a clock and timer on every page.
@@ -37,7 +38,6 @@ FieldClass brings statistics, meta-analysis, community and field ecology, system
 - **1.78** — enzyme kinetics (Vmax, Km, kind of inhibition) and growth curves (von Bertalanffy, Gompertz, logistic).
 - **1.77** — FieldClass can be open in two windows without losing work; a new logo and full name; files with several hundred thousand rows.
 - **1.76** — paste from Excel into every data box.
-- **1.75** — Back and Reset everywhere; water quality from invertebrates.
 
 All changes: [CHANGELOG](https://github.com/shripkj-stack/fieldclass/blob/main/CHANGELOG.md).
 
