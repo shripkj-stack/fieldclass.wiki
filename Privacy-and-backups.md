@@ -1,9 +1,9 @@
 # Privacy and backups
 
 ## Your data stay on your computer
-Everything runs in your browser. Your workspace is stored in the browser on your computer (IndexedDB) and is **never uploaded**. The app makes no network requests, except two optional ones that you start yourself: installing the OCR engine and checking for component updates, both from the public npm registry with integrity checks. The AI question tool only builds instructions for you to copy into an assistant of your choice; FieldClass itself sends nothing.
+Everything runs in your browser. Your workspace is stored in the browser on your computer (IndexedDB) and is **never uploaded**. The app makes no network requests, except optional ones that you start yourself or switch on: looking for a new version of FieldClass in its GitHub releases (from version 1.82), and installing the OCR engine or component updates from the public npm registry. Downloads are checked for integrity. Nothing about you or your work is sent; like every website, GitHub and npm see your internet address. The AI question tool only builds instructions for you to copy into an assistant of your choice; FieldClass itself sends nothing.
 
-The browser enforces this: `fieldclass.html` carries a Content Security Policy that allows network connections only to the npm registry and blocks forms, remote images and embedded pages.
+The browser enforces this: `fieldclass.html` carries a Content Security Policy that allows network connections only to the npm registry and the FieldClass releases on GitHub, and blocks forms, remote images and embedded pages.
 
 ## What this means for you
 - Your work belongs to **this browser on this computer and this file location**. Another browser, another computer, or a copy of the file in another folder opens with an empty workspace. Move work with a backup file.
