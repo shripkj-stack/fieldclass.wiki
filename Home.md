@@ -28,6 +28,7 @@ FieldClass brings statistics, meta-analysis, community and field ecology, system
 
 ## New in the latest versions
 
+- **1.85** — a better Research Hub: check references before you import them (Scopus, PubMed, Web of Science, EndNote, Zotero), several reviews, evidence fields of your own, and citations in manuscripts (APA, Harvard, Vancouver). On the blackboard, PDF files open much faster, each in its own tab, to scroll or page by page.
 - **1.84.1** — a repair: while presenting slides, the pointer and *Enlarge a part* also work on pictures. New video: [Digital blackboard and presentations](https://youtu.be/AQta8DUGECc).
 - **1.84** — a pointer with a trail, a spotlight, easy zoom and neat lines, on the blackboard and on slides; H hides the tools, F is full screen, ? shows all keys.
 - **1.83** — an easy start for teachers, researchers and students; *Give your opinion*, a short form that also works without internet.
