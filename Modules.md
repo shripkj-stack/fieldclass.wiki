@@ -16,6 +16,8 @@ Each test has its own page: the data on the left; the finding in one sentence, a
 - **Analysis history**: every analysis you run, with its data and dataset version. See [[Reproducibility and Analysis history]].
 - **Analysis plans**: write down the planned analysis and lock it before you look at the result.
 
+**Large data** (from version 1.88): large models and tests run in the background, so you can open other pages meanwhile. *Running* in the top bar shows them, with Stop. Charts with thousands of values draw a selection of the points; the calculation uses every value.
+
 ## Meta-Analysis Studio
 Effect sizes (standardised mean differences, ratio of means, odds and risk ratios and more), fixed, DerSimonian–Laird and REML models with (modified) Knapp–Hartung, heterogeneity and prediction intervals, subgroups, meta-regression, leave-one-out, Egger's test, trim-and-fill, forest, funnel and orchard plots, and multilevel models for several effect sizes per study.
 
@@ -51,6 +53,8 @@ Effect sizes (standardised mean differences, ratio of means, odds and risk ratio
 
 ## Research Hub
 **Project workflow** shows each study on one page: question, data or evidence, analysis, result and report, with the next step. Results in a manuscript stay linked to their analysis and are flagged when a new run gives other numbers.
+
+**Project folders and PDFs of papers** (version 1.87): choose a place for the FieldClass folder in Settings & Backup (Chrome or Edge on a computer). *Save to its folders* on the project page then writes the data, manuscripts, results and figures, and a reproducibility record into folders of their own. Add many PDFs at once: FieldClass finds the reference of each by DOI, title or file name and saves it with a clear name. In every browser, *ZIP* saves the project folders in one file, without the PDFs of papers.
 
 **From search to manuscript** (version 1.85): import several files at once (RIS, BibTeX, CSV, PubMed .nbib, Web of Science, EndNote .enw, CSL-JSON) and see duplicates and missing details before anything is saved; keep several reviews apart; list the studies that still need an evidence record, with fields of your own; send a study's numbers to the effect-size calculator; cite in a manuscript with a reference list in APA, Harvard or Vancouver style, also in Word. An example review with invented data opens from the empty *References* section.
 
