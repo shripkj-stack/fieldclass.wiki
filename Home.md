@@ -28,6 +28,8 @@ FieldClass brings statistics, meta-analysis, community and field ecology, system
 
 ## New in the latest versions
 
+- **1.88** — go on working while a large analysis runs: large models and tests are calculated in the background, up to three at a time, each with its own Stop, and a message says when the result is ready. Large data no longer freezes the window.
+- **1.87** — one folder for your files, on the computer or on a USB drive: each project gets folders for data, PDFs of papers, manuscripts, results and reproducibility. PDFs are matched to your references and named clearly. A project can also be saved as one ZIP file.
 - **1.86** — Document Studio: handouts with several slides on a sheet, booklets, smaller files with text that can still be searched, and a preview; bookmarks and fillable fields are kept. **Privacy repair:** a PDF made from some pages of another one no longer stores pages that you left out ([[what to check|FAQ and troubleshooting]]). New video: [Literature review step by step](https://youtu.be/ALt5p8HqV_A).
 - **1.85.1** — repairs in the Document Studio: *Save cleaned copy* really takes out attachments, scripts and comments; page numbers on cropped pages.
 - **1.85** — a better Research Hub: check references before you import them (Scopus, PubMed, Web of Science, EndNote, Zotero), several reviews, evidence fields of your own, and citations in manuscripts (APA, Harvard, Vancouver). On the blackboard, PDF files open much faster, each in its own tab, to scroll or page by page.
