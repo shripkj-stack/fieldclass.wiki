@@ -14,7 +14,8 @@ The browser enforces this: `fieldclass.html` carries a Content Security Policy t
 ## Backups
 - **Download backup** (Settings & Backup) saves the whole workspace as one file.
 - **Automatic backups** write to a folder of your choice, and optionally to a second folder (another drive, a USB stick, a cloud-synced folder). They need Chrome or Edge; in Firefox, download backups regularly.
-- **Backup protection** encrypts backup files with a password (AES-256-GCM; key derived with PBKDF2-SHA-256, 600,000 iterations). Keep the password safe: a protected backup cannot be opened without it.
+- **FieldClass folder** (from 1.87, Chrome or Edge on a computer): choose a place once, and automatic backups, blackboards, project files and PDFs of papers go into one folder. Your work itself stays in the browser; the folder holds copies.
+- **Backup protection** encrypts backup files with a password (AES-256-GCM; key derived with PBKDF2-SHA-256, 600,000 iterations). Keep the password safe: a protected backup cannot be opened without it. It covers only backups: project files and PDFs in the FieldClass folder are ordinary files.
 - **Restore** shows a preview first, and can **Merge** a backup into your current work instead of replacing it.
 - **Safety copies** are made automatically before risky actions, such as a restore.
 - **Recently deleted** keeps deleted items for 30 days, with Undo.
