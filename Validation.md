@@ -2,7 +2,7 @@
 
 FieldClass is checked against R (R 4.3.3; metafor, vegan, lme4, lmerTest, glmmTMB, performance, survival, MASS, car, emmeans, circular, pscl, unmarked and others).
 
-- **2788 of 2788 reference values agree** with R (version 1.86), in **572 reference cases**. 260 of them are hard cases: missing values, ties, zeros, tiny and unbalanced samples, singular fits and inputs that must be refused.
+- **2788 of 2788 reference values agree** with R (version 1.88), in **572 reference cases**. 260 of them are hard cases: missing values, ties, zeros, tiny and unbalanced samples, singular fits and inputs that must be refused.
 - The check can be **re-run inside the app**: *Statistical Validation → Run all checks*. It runs on your own computer.
 - **Every analysis exports an R script** that re-runs it and confirms that R gives the same numbers. GitHub Actions runs all the example scripts in R on every change.
 
