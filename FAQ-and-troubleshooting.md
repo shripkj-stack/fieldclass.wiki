@@ -42,6 +42,12 @@ This was a fault before version 1.85. Update, and import the .nbib file again.
 **A second PDF on the blackboard was mixed with the first one.**
 This was a fault before version 1.85. After the update each PDF opens in its own tab. In boards that you made earlier the pages stay as they are; you can move or delete them under *All pages* (**G**).
 
+**I shared some pages of a PDF. Can the other pages still be found in the file?**
+Possibly, if you made the file with a version before 1.86. A link (for example in a contents page) or a form field could bring along pages that you had left out; they were stored, but not shown. In version 1.86 or later open the file in **Document Studio → Metadata & privacy** and click **Inspect this PDF**. If it lists hidden pages, make the file again and share the new copy.
+
+**Is a PDF that I cleaned with “Save cleaned copy” safe?**
+Before version 1.85.1 removed comments, scripts and attached files could still be stored in the copy. Update, open the copy with **Inspect this PDF**, and if it reports leftovers, clean the original PDF again. Names in the text or pictures of the pages are never removed, so check those yourself.
+
 **The tools of the blackboard have disappeared.**
 Press **H**, or tap the small button at the lower right. **?** shows all keys.
 
