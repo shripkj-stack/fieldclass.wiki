@@ -66,6 +66,12 @@ The data do not reach far enough for the answer, for example when growth has not
 **A CSV file came in as a single column.**
 FieldClass reads files separated by commas, semicolons or tabs. If a file still arrives as one column, save it from Excel as "CSV UTF-8 (comma delimited)", or import the Excel file itself.
 
+**A large analysis is running. Can I do something else?**
+Yes, from version 1.88. Open another page or start another calculation; a message tells you when the result is ready. Keep the window open: closing or reloading it ends the calculation.
+
+**Can I work directly from a USB drive on several computers?**
+Not yet. The FieldClass folder on a USB drive holds project files, PDFs and backups, but your work itself stays in the browser of each computer. To move it, download a backup and restore it on the other computer.
+
 **What can FieldClass not do?**
 It cannot check how your data were collected (design, independence, the experimental unit), it does not search literature databases, and it has no shared accounts or live editing. Phylogenetic, network and Bayesian meta-analysis are not included: export the R script and continue in R. The full list is in the user guide, chapter 14 *Limitations*.
 
