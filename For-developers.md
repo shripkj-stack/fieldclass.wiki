@@ -8,6 +8,8 @@
 - Ten topic folders (research, meta-analysis, statistics, biology, data, teaching, documents, dataviz, platform, validation). Each keeps its calculations apart in an `engine/` folder: pure functions that use nothing from the page.
 - `tools/manifest.txt` gives the build order.
 - **Engine contract:** every statistical method is registered in `FC_ENGINES` (`src/js/platform/engine/1120-engine-contract.js`) under the id it has in `validation/methods.json`, and is reached only through `fcRun(methodId, input, options)`. Methods built from several engine functions are reached as operations, `fcRun('<id>', {op: '<function>', …})`.
+- **Modules** (from 1.88): a new part of FieldClass describes itself with `fcModule({…})`: its pages, menu button, search words and calculations. No existing file has to change. Copy [`examples/module-template/`](https://github.com/shripkj-stack/fieldclass/tree/main/examples/module-template); see “Adding a module” in docs/DEVELOPING.md.
+- **Large calculations** run in up to three background workers through `fcAuto` or `fcBusy`, with the same engine code as on the page.
 - **Workspace:** every kind of record FieldClass keeps is described once, in `FC_WORKSPACE`.
 - **Analysis records:** when a page reports a result, `src/js/platform/1122-analysis-history.js` keeps it with the methods it ran and its dataset version.
 
