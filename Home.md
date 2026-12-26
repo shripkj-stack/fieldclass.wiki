@@ -28,6 +28,8 @@ FieldClass brings statistics, meta-analysis, community and field ecology, system
 
 ## New in the latest versions
 
+- **1.86** — Document Studio: handouts with several slides on a sheet, booklets, smaller files with text that can still be searched, and a preview; bookmarks and fillable fields are kept. **Privacy repair:** a PDF made from some pages of another one no longer stores pages that you left out ([[what to check|FAQ and troubleshooting]]). New video: [Literature review step by step](https://youtu.be/ALt5p8HqV_A).
+- **1.85.1** — repairs in the Document Studio: *Save cleaned copy* really takes out attachments, scripts and comments; page numbers on cropped pages.
 - **1.85** — a better Research Hub: check references before you import them (Scopus, PubMed, Web of Science, EndNote, Zotero), several reviews, evidence fields of your own, and citations in manuscripts (APA, Harvard, Vancouver). On the blackboard, PDF files open much faster, each in its own tab, to scroll or page by page.
 - **1.84.1** — a repair: while presenting slides, the pointer and *Enlarge a part* also work on pictures. New video: [Digital blackboard and presentations](https://youtu.be/AQta8DUGECc).
 - **1.84** — a pointer with a trail, a spotlight, easy zoom and neat lines, on the blackboard and on slides; H hides the tools, F is full screen, ? shows all keys.
