@@ -36,6 +36,12 @@ The new file was saved in another folder or with another name, such as “fieldc
 **While I present slides, the pointer or the zoom stops when I press on a picture.**
 This was a fault in version 1.84. Update to 1.84.1 or later (**Update & install**).
 
+**My PubMed file gave only one reference.**
+This was a fault before version 1.85. Update, and import the .nbib file again.
+
+**A second PDF on the blackboard was mixed with the first one.**
+This was a fault before version 1.85. After the update each PDF opens in its own tab. In boards that you made earlier the pages stay as they are; you can move or delete them under *All pages* (**G**).
+
 **The tools of the blackboard have disappeared.**
 Press **H**, or tap the small button at the lower right. **?** shows all keys.
 
