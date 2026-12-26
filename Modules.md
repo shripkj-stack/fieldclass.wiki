@@ -67,7 +67,9 @@ Syllabus manager with course and programme outcomes, lecture planner, study mate
 **Blackboard** (from version 1.82): a full-screen board for touch screens, pen tablets and online classes. Pen, highlighter, eraser, shapes that snap to graph paper, text and curtain; a pointer with a trail that goes away by itself, a dot or a spotlight; a zoom bar (enlarge a part, page as wide as the screen, move the page); lines and circles that become neat when you hold the pen still; pages with an overview; undo and reset. Pictures and PDF files can be opened to write on; from version 1.85 each PDF has its own tab, to scroll or page by page. Boards are saved as PDF, in Chrome and Edge also in a folder of your computer. A second window shows only the board, to share in Meet, Zoom or Teams. Watch the [3-minute video](https://youtu.be/AQta8DUGECc).
 
 ## Document Studio
-Merge, split, compress and edit PDFs, and offline OCR.
+Merge, organise, split and compress PDFs; images to PDF and back; watermarks and page numbers; hidden information shown and removed; text extraction and offline OCR. Nothing is uploaded, and the original file is never changed.
+
+**From version 1.86:** *Handouts & booklet* puts 2, 4, 6 or 9 pages or slides on a sheet, or 1 to 3 with lines for notes, with a heading in any language, or makes a booklet to print on both sides and fold. *Smaller pictures* shrinks only the pictures, so the text can still be searched. Bookmarks, links and fillable fields stay with their pages; digital signatures and attached files cannot be kept. *Preview first* shows the result before it is saved, and *Go on with this new file* takes it to another tool or to the blackboard. *Try it with a practice PDF* makes an invented lesson to practise with.
 
 
 ## System
